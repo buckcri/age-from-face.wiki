@@ -1,9 +1,10 @@
 TODOs:
 # Modell
-* [] Prädiktion des Alters als Durchschnitt von (Vektor * Labels)
-* [] Weitere Metriken anwenden (https://neptune.ai/blog/keras-metrics)
+* [x] Prädiktion des Alters als Durchschnitt von (Vektor * Labels)
+* [] Overfitting verbessern
 * [] batch normalisation
 * [] Größeres Netz (Knoten und Layer austesten)
+* [] Weitere Metriken anwenden (https://neptune.ai/blog/keras-metrics)
 
 # Analyse
 * [] Bessere Fehleranalyse: Schlechteste und beste Bilder aus validation ermitteln und anzeigen
