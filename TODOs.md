@@ -16,3 +16,6 @@ TODOs:
 * [ ] Github-Repo: Preview-Bild erstellen und einchecken
 * [ ] Abschlusspräsentation: Gliederung/...
 * [ ] Kontaktinformationen in README.md hinterlegen
+
+# Sonstiges
+* [ ] Lizenz?
