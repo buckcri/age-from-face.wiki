@@ -1,11 +1,11 @@
 TODOs:
 # Modell
 
-* [x] Prädiktion des Alters als Durchschnitt von (Vektor * Labels)
-* [ ] Overfitting verbessern
-* [ ] batch normalisation
-* [ ] Größeres Netz (Knoten und Layer austesten)
-* [ ] Weitere Metriken anwenden (https://neptune.ai/blog/keras-metrics)
+* [ ] Prädiktion des Alters als Durchschnitt von (Vektor * Labels)?
+* [x] Overfitting verbessern
+* [x] batch normalisation
+* [x] Größeres Netz (Knoten und Layer austesten)
+* [x] Weitere Metriken anwenden (https://neptune.ai/blog/keras-metrics)
 * [ ] Statt mehrerer Kategorien nur eine output node für das Alter ([0,1]?)
 * [ ] Zusammenfassen von Kategorien (z.B. Baby, Kleinkind, Teen, YA, Adult, Senior)
 
