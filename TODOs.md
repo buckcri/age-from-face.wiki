@@ -6,6 +6,7 @@ TODOs:
 * [ ] batch normalisation
 * [ ] Größeres Netz (Knoten und Layer austesten)
 * [ ] Weitere Metriken anwenden (https://neptune.ai/blog/keras-metrics)
+* [ ] Statt mehrerer Kategorien nur eine output node für das Alter ([0,1]?)
 
 # Analyse
 * [ ] Bessere Fehleranalyse: Schlechteste und beste Bilder aus validation ermitteln und anzeigen
