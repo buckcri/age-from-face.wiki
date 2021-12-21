@@ -7,6 +7,7 @@ TODOs:
 * [ ] Größeres Netz (Knoten und Layer austesten)
 * [ ] Weitere Metriken anwenden (https://neptune.ai/blog/keras-metrics)
 * [ ] Statt mehrerer Kategorien nur eine output node für das Alter ([0,1]?)
+* [ ] Zusammenfassen von Kategorien (z.B. Baby, Kleinkind, Teen, YA, Adult, Senior)
 
 # Analyse
 * [ ] Bessere Fehleranalyse: Schlechteste und beste Bilder aus validation ermitteln und anzeigen
