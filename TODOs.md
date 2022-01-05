@@ -17,4 +17,4 @@ TODOs:
 * [ ] Kontaktinformationen in README.md hinterlegen
 
 # Sonstiges
-* [ ] Lizenz?
+* [x] Lizenz -> AGPL v3.0
