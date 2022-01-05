@@ -1,7 +1,5 @@
 TODOs:
 # Modell
-
-* [ ] Prädiktion des Alters als Durchschnitt von (Vektor * Labels)?
 * [x] Overfitting verbessern
 * [x] batch normalisation
 * [x] Größeres Netz (Knoten und Layer austesten)
