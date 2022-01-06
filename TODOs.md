@@ -4,7 +4,7 @@ TODOs:
 * [x] batch normalisation
 * [x] Größeres Netz (Knoten und Layer austesten)
 * [x] Weitere Metriken anwenden (https://neptune.ai/blog/keras-metrics)
-* [ ] Statt mehrerer Kategorien nur eine output node für das Alter ([0,1]?)
+* [x] Statt mehrerer Kategorien nur eine output node für das Alter ([0,1]?)
 * [x] Zusammenfassen von Kategorien (z.B. Baby, Kleinkind, Teen, YA, Adult, Senior)
 
 # Analyse
