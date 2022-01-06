@@ -12,7 +12,7 @@ TODOs:
 
 # Präsentation
 * [ ] Notebook: Livetest ermöglichen (erst zufälliges Bild zeigen, dann echtes Alter und Prädiktion)
-* [ ] Github-Repo: Preview-Bild erstellen und einchecken
+* [x] Github-Repo: Preview-Bild erstellen und einchecken
 * [ ] Abschlusspräsentation: Gliederung/...
 * [ ] Kontaktinformationen in README.md hinterlegen
 
